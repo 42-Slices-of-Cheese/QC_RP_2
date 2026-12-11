@@ -1,0 +1,4 @@
+backend,qubits,largest_component,has_100_connected,average_2q_error,subset_2q_error,pending_jobs
+ibm_kingston,156,156,True,0.028412814105269298,0.0033521249204478566,113
+ibm_marrakesh,156,156,True,0.02219208840519535,0.013845415902528633,8
+ibm_fez,156,156,True,0.014501321466282312,0.017719886189840016,37
